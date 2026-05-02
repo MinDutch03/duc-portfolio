@@ -32,9 +32,9 @@ async function handler(req: NextRequest) {
         throw new Error("Failed to verify email");
       }
       const isValid =
-        data.is_valid_format.value &&
+        data.is_valid_format?.value &&
         data.deliverability === "DELIVERABLE" &&
-        !data.is_disposable_email.value;
+        !data.is_disposable_email?.value;
 
       if (!isValid) {
         return NextResponse.json(
