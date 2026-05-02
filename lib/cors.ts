@@ -7,8 +7,8 @@ function getAllowedOrigins(): string[] {
   }
   // Fallback defaults (production)
   return [
-    "https://www.minhducnguyen.com",
-    "https://www.www.minhducnguyen.com",
+    "https://duc-portfolio-zeta.vercel.app/",
+    "https://www.duc-portfolio-zeta.vercel.app/",
   ];
 }
 
