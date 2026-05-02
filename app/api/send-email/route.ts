@@ -33,7 +33,7 @@ async function handler(req: NextRequest) {
       }
       const isValid =
         data.is_valid_format?.value &&
-        data.deliverability === "DELIVERABLE" &&
+        data.deliverability !== "UNDELIVERABLE" &&
         !data.is_disposable_email?.value;
 
       if (!isValid) {
